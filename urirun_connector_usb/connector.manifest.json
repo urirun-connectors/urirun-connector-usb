@@ -45,6 +45,7 @@
     "usb://host/devices/query/find",
     "usb://host/devices/query/list",
     "usb://host/devices/query/probe",
+    "usb://host/doctor/query/report",
     "usb://host/input/query/list"
   ],
   "useCases": [

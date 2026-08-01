@@ -10,6 +10,7 @@ HAS_SYSFS = os.path.isdir(c.SYS_USB)
 def test_bindings_valid():
     b = c.urirun_bindings()
     assert set(b["bindings"]) == {
+        "usb://host/doctor/query/report",
         "usb://host/devices/query/probe",
         "usb://host/devices/query/list",
         "usb://host/devices/query/find",
