@@ -1,0 +1,86 @@
+{
+  "authority": "catalog_only_no_execution_grant",
+  "entries": [
+    {
+      "content_sha256": "sha256:9b6a86efe56d50c03157e686b26e1577f2cecc137afbdf17bbe95d3148b2a646",
+      "effects": [
+        "read"
+      ],
+      "id": "usb://host/cameras/query/list",
+      "scheme": "usb",
+      "source_id": "USB_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_usb/connector.manifest.json",
+      "uri": "usb://host/cameras/query/list"
+    },
+    {
+      "content_sha256": "sha256:9b6a86efe56d50c03157e686b26e1577f2cecc137afbdf17bbe95d3148b2a646",
+      "effects": [
+        "read"
+      ],
+      "id": "usb://host/devices/query/find",
+      "scheme": "usb",
+      "source_id": "USB_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_usb/connector.manifest.json",
+      "uri": "usb://host/devices/query/find"
+    },
+    {
+      "content_sha256": "sha256:9b6a86efe56d50c03157e686b26e1577f2cecc137afbdf17bbe95d3148b2a646",
+      "effects": [
+        "read"
+      ],
+      "id": "usb://host/devices/query/list",
+      "scheme": "usb",
+      "source_id": "USB_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_usb/connector.manifest.json",
+      "uri": "usb://host/devices/query/list"
+    },
+    {
+      "content_sha256": "sha256:9b6a86efe56d50c03157e686b26e1577f2cecc137afbdf17bbe95d3148b2a646",
+      "effects": [
+        "read"
+      ],
+      "id": "usb://host/devices/query/probe",
+      "scheme": "usb",
+      "source_id": "USB_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_usb/connector.manifest.json",
+      "uri": "usb://host/devices/query/probe"
+    },
+    {
+      "content_sha256": "sha256:9b6a86efe56d50c03157e686b26e1577f2cecc137afbdf17bbe95d3148b2a646",
+      "effects": [
+        "read"
+      ],
+      "id": "usb://host/doctor/query/report",
+      "scheme": "usb",
+      "source_id": "USB_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_usb/connector.manifest.json",
+      "uri": "usb://host/doctor/query/report"
+    },
+    {
+      "content_sha256": "sha256:9b6a86efe56d50c03157e686b26e1577f2cecc137afbdf17bbe95d3148b2a646",
+      "effects": [
+        "read"
+      ],
+      "id": "usb://host/input/query/list",
+      "scheme": "usb",
+      "source_id": "USB_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_usb/connector.manifest.json",
+      "uri": "usb://host/input/query/list"
+    }
+  ],
+  "entry_count": 6,
+  "generated_by": "wellmanifest-registry/0.1.0",
+  "grants_execution_authority": false,
+  "projection_id": "USB_ROUTES_V1",
+  "schema": "wellmanifest.registry/projection/v1",
+  "source_dsl": "urirun_connector_usb/connector.registry.policy",
+  "spec_sha256": "sha256:48f4009d92c3d8fd78a8fd4eada0a2cbd2a21cb1210eb0cf6c13d1309375f812",
+  "target_schema": "wellmanifest.registry/connectors/v1",
+  "ttl": null
+}
