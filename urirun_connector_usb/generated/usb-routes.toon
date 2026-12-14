@@ -1,0 +1,8 @@
+# wellmanifest.registry/toon@1 projection=USB_ROUTES_V1 schema=wellmanifest.registry/connectors/v1
+entries[6]{id,uri,source_kind,effects}:
+  usb://host/cameras/query/list,usb://host/cameras/query/list,connector,read
+  usb://host/devices/query/find,usb://host/devices/query/find,connector,read
+  usb://host/devices/query/list,usb://host/devices/query/list,connector,read
+  usb://host/devices/query/probe,usb://host/devices/query/probe,connector,read
+  usb://host/doctor/query/report,usb://host/doctor/query/report,connector,read
+  usb://host/input/query/list,usb://host/input/query/list,connector,read
